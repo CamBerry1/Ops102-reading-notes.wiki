@@ -1,1 +1,1 @@
-Welcome to the Ops102-reading-notes wiki!
+This repository contains all reading summaries from Ops 102 - Intro to Computer Operations
